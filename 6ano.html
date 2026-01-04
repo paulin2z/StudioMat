@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>6º Ano - Conteúdos</title>
+  <link rel="stylesheet" href="css/anos.css">
+</head>
+<body>
+  <header>
+    <h1 style="text-align: center;">📘 Conteúdos do 6º Ano</h1>
+
+    <nav class="navbar">
+      <button class="navbar-toggle" aria-label="Abrir menu" aria-expanded="false">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+
+      <ul class="navbar-links">
+        <li><a href="index.html">🏠 Página Inicial</a></li>
+        <li><a href="contato.html">📞 Contato</a></li>
+        <li><a href="conteudos.html">🗂 Conteúdos por Ano</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- Seção de Exercícios -->
+    <section class="card">
+  <h2>Assuntos</h2>
+  <p><strong>Principais temas do 6º Ano:</strong></p>
+  <ul>
+    <li>⚡ <strong>Potenciação</strong></li>
+    <li>➗ <strong>Frações e Operações</strong></li>
+    <li>🔢 <strong>Números Decimais</strong></li>
+    <li>📐 <strong>Geometria Básica</strong></li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2>Exercícios</h2>
+  <p><strong>Pratique e fixe o conteúdo:</strong></p>
+  <ul>
+    <li><a href="docs/exercicios_potenciacao.docx">⚡ Exercícios de Potenciação</a></li>
+    <li><a href="docs/exercicios_fracoes.docx">➗ Exercícios de Frações</a></li>
+    <li><a href="docs/exercicios_geometria.docx">📐 Exercícios de Geometria</a></li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2>Materiais Extras</h2>
+  <p><strong>Reforce seus estudos com recursos visuais:</strong></p>
+  <img src="img/potenciacao.png" alt="Mapa de Potenciação" class="imagem-conteudo">
+  <ul>
+    <li><a href="docs/apostila_6ano.pdf">📄 Apostila Completa do 6º Ano</a></li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2>Quiz Online</h2>
+  <p><strong>Transforme o estudo em jogo:</strong></p>
+  <a class="botão" href="https://kahoot.com" target="_blank">🚀 Kahoot</a>
+  <a class="botão" href="https://quizizz.com" target="_blank">🔥 Quizizz</a>
+</section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Studio Mat. Todos os direitos reservados.</p>
+  </footer>
+
+  <script>
+    const navbar = document.querySelector('.navbar');
+    const toggle = document.querySelector('.navbar-toggle');
+
+    toggle.addEventListener('click', () => {
+      navbar.classList.toggle('open');
+    });
+  </script>
+</body>
+</html>
